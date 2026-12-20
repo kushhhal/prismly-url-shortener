@@ -1,0 +1,8 @@
+{"op":"put","code":"bCcJYtk","target":"https://docs-cybersec.thalesgroup.com/bundle/on-premises-knowledgebase-reference-guide/page/abnormally_long_url.htm","title":"","createdAt":1797755752440,"expiresAt":0,"maxClicks":0,"enabled":true}
+{"op":"click","code":"bCcJYtk","ts":1797755763950,"b":"Chrome","o":"Windows","d":"Desktop","r":"Direct","lc":1797755752440}
+{"op":"click","code":"bCcJYtk","ts":1797755784821,"b":"Chrome","o":"Windows","d":"Desktop","r":"Direct","lc":1797755752440}
+{"op":"put","code":"bCcJYtk","target":"https://docs-cybersec.thalesgroup.com/bundle/on-premises-knowledgebase-reference-guide/page/abnormally_long_url.htm","title":"","createdAt":1797755752440,"expiresAt":0,"maxClicks":0,"enabled":false}
+{"op":"put","code":"bCcJYtk","target":"https://docs-cybersec.thalesgroup.com/bundle/on-premises-knowledgebase-reference-guide/page/abnormally_long_url.htm","title":"","createdAt":1797755752440,"expiresAt":0,"maxClicks":0,"enabled":true}
+{"op":"click","code":"bCcJYtk","ts":1797755808287,"b":"Chrome","o":"Windows","d":"Desktop","r":"Direct","lc":1797755752440}
+{"op":"put","code":"bCcJYtk","target":"https://docs-cybersec.thalesgroup.com/bundle/on-premises-knowledgebase-reference-guide/page/abnormally_long_url.htm","title":"","createdAt":1797755752440,"expiresAt":0,"maxClicks":0,"enabled":false}
+{"op":"del","code":"bCcJYtk"}
